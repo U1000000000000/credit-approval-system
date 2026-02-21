@@ -1,0 +1,9 @@
+django>=4.0
+djangorestframework
+psycopg2-binary
+celery
+redis
+openpyxl
+gunicorn
+python-decouple
+python-dateutil
